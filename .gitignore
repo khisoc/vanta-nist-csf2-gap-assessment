@@ -1,0 +1,10 @@
+# Office temporary/lock files
+~$*.xlsx
+~$*.docx
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
